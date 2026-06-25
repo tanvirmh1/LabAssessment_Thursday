@@ -1,0 +1,1 @@
+Git Status is used to show the current state of the working directory and staging area. The Git command of git status is "git status". This status is used to see the staging area and what is going on in the directory.
